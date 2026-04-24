@@ -1,0 +1,7 @@
+{ ... }:
+
+{
+  imports = [
+    ./compositor/niri.nix
+  ];
+}
