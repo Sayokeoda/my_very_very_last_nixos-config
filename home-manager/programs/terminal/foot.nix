@@ -4,7 +4,7 @@
   options.my-modules.foot.enable =
     lib.mkEnableOption "Activate foot";
 
-  config = lib.mkIf config.my.modules.foot.enable {
+  config = lib.mkIf config.my-modules.foot.enable {
     programs.foot = {
       enable = true;
       settings = {
@@ -13,7 +13,7 @@
           dpi-aware = "yes";
         };
         colors-dark = {
-          alpha = "0.9"
+          alpha = "0.9";
           background = "181818";
         };
       };

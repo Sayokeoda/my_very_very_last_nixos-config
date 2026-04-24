@@ -13,7 +13,7 @@
     sessionCommand = lib.mkOption {
       type = lib.types.str;
       default = "";
-      description = "execute compositor session"
+      description = "execute compositor session";
     };
   };
 
