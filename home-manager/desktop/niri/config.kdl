@@ -198,7 +198,6 @@ layout {
         off
 
         width 4
-        corner-radius 12
         active-color "#ffc87f"
         inactive-color "#505050"
 
