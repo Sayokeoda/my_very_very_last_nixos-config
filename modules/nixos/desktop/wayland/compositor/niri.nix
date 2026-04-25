@@ -9,7 +9,7 @@
 
     modules.greetd = {
       enable = true;
-      sessionCommand = "${pkgs.greetd.tuigreet}/bin/tuigreet --time --cmd niri-session";
+      sessionCommand = "${pkgs.tuigreet}/bin/tuigreet --time --cmd niri-session";
     };
   };
 }

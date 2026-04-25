@@ -2,13 +2,13 @@
 
 {
   imports = [
- #   ./desktop
+    ./desktop
     ./programs
   ];
 
   my-modules = {
     foot.enable = true;
-  #  niri.enable = true;
+    niri.enable = true;
   };
 
   home.username = "Sayokeoda";

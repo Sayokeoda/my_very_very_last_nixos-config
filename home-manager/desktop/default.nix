@@ -2,6 +2,6 @@
 
 {
   imports = [
-    ./compositor/niri.nix
+    ./niri/niri.nix
   ];
 }
