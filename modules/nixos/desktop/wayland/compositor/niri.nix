@@ -6,6 +6,7 @@
 
   config = lib.mkIf config.modules.niri.enable {
     programs.niri.enable = true;
+    programs.ydotool.enable = true;
 
     modules.greetd = {
       enable = true;

@@ -6,6 +6,6 @@
 
   config = lib.mkIf config.my-modules.niri.enable {
 
-    xdg.configFile."niri/config.kdl".source = ./config.kdl;
+    xdg.configFile."niri/config.kdl".source = ../../config/niri/config.kdl;
   };
 }
